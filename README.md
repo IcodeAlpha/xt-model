@@ -4,8 +4,6 @@ A from-scratch implementation of **possession-value modeling** in football analy
 extended into a full player-evaluation toolkit. The core question: *how much did that
 pass, carry, tackle or corner actually help (or stop) a goal-scoring chance?*
 
-Everything is built on real professional data from **[StatsBomb Open Data](https://github.com/statsbomb/open-data)**
-(free, no API key): the complete **FIFA World Cup 2022**, all 64 matches, event by event.
 
 The project has three layers:
 
